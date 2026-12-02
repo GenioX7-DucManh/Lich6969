@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/widgetImageView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitCenter"
+        android:contentDescription="Lịch Việt Widget" />
+
+    <TextView
+        android:id="@+id/widgetPlaceholder"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:padding="12dp"
+        android:text="Mở Lịch Việt → Widget → Đồng bộ"
+        android:textColor="#FFFFFF"
+        android:background="#880F172A"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+</FrameLayout>
